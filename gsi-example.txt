@@ -1,0 +1,1001 @@
+{
+	"provider": {
+		"name": "Counter-Strike: Global Offensive",
+		"appid": 730,
+		"version": 14160,
+		"steamid": "76561198329629332",
+		"timestamp": 1778534359
+	},
+	"map": {
+		"mode": "competitive",
+		"name": "de_dust2",
+		"phase": "live",
+		"round": 1,
+		"team_ct": {
+			"score": 1,
+			"consecutive_round_losses": 0,
+			"timeouts_remaining": 1,
+			"matches_won_this_series": 0
+		},
+		"team_t": {
+			"score": 0,
+			"consecutive_round_losses": 2,
+			"timeouts_remaining": 1,
+			"matches_won_this_series": 0
+		},
+		"num_matches_to_win_series": 0,
+		"round_wins": {
+			"1": "ct_win_defuse"
+		}
+	},
+	"round": {
+		"phase": "freezetime"
+	},
+	"phase_countdowns": {
+		"phase": "freezetime",
+		"phase_ends_in": "14.3"
+	},
+	"player": {
+		"steamid": "424",
+		"name": "Дашен",
+		"observer_slot": 5,
+		"team": "CT",
+		"activity": "menu",
+		"state": {
+			"health": 100,
+			"armor": 100,
+			"helmet": true,
+			"flashed": 0,
+			"smoked": 0,
+			"burning": 0,
+			"money": 3650,
+			"round_kills": 0,
+			"round_killhs": 0,
+			"round_totaldmg": 0,
+			"equip_value": 2250
+		},
+		"weapons": {
+			"weapon_0": {
+				"name": "weapon_knife",
+				"paintkit": "default",
+				"type": "Knife",
+				"state": "holstered"
+			},
+			"weapon_1": {
+				"name": "weapon_hkp2000",
+				"paintkit": "default",
+				"type": "Pistol",
+				"ammo_clip": 13,
+				"ammo_clip_max": 13,
+				"ammo_reserve": 4,
+				"state": "holstered"
+			},
+			"weapon_2": {
+				"name": "weapon_nova",
+				"paintkit": "default",
+				"type": "Shotgun",
+				"ammo_clip": 8,
+				"ammo_clip_max": 8,
+				"ammo_reserve": 32,
+				"state": "active"
+			}
+		},
+		"match_stats": {
+			"kills": 3,
+			"assists": 0,
+			"deaths": 0,
+			"mvps": 1,
+			"score": 8
+		}
+	},
+	"allplayers": {
+		"308": {
+			"name": "Колін",
+			"observer_slot": 0,
+			"team": "CT",
+			"state": {
+				"health": 100,
+				"armor": 0,
+				"helmet": false,
+				"flashed": 0,
+				"smoked": 0,
+				"burning": 0,
+				"money": 50,
+				"round_kills": 0,
+				"round_killhs": 0,
+				"round_totaldmg": 0,
+				"equip_value": 4950
+			},
+			"weapons": {
+				"weapon_0": {
+					"name": "weapon_knife",
+					"paintkit": "default",
+					"type": "Knife",
+					"state": "holstered"
+				},
+				"weapon_1": {
+					"name": "weapon_hkp2000",
+					"paintkit": "default",
+					"type": "Pistol",
+					"ammo_clip": 13,
+					"ammo_clip_max": 13,
+					"ammo_reserve": 4,
+					"state": "holstered"
+				},
+				"weapon_2": {
+					"name": "weapon_awp",
+					"paintkit": "default",
+					"type": "SniperRifle",
+					"ammo_clip": 5,
+					"ammo_clip_max": 5,
+					"ammo_reserve": 2,
+					"state": "active"
+				}
+			},
+			"match_stats": {
+				"kills": 1,
+				"assists": 1,
+				"deaths": 1,
+				"mvps": 0,
+				"score": 3
+			},
+			"position": "182.25, 2439.01, -120.97",
+			"forward": "0.997, -0.076, -0.000"
+		},
+		"312": {
+			"name": "Волт",
+			"observer_slot": 1,
+			"team": "CT",
+			"state": {
+				"health": 100,
+				"armor": 100,
+				"helmet": true,
+				"flashed": 0,
+				"smoked": 0,
+				"burning": 0,
+				"money": 850,
+				"round_kills": 0,
+				"round_killhs": 0,
+				"round_totaldmg": 0,
+				"equip_value": 3650
+			},
+			"weapons": {
+				"weapon_0": {
+					"name": "weapon_knife",
+					"paintkit": "default",
+					"type": "Knife",
+					"state": "holstered"
+				},
+				"weapon_1": {
+					"name": "weapon_p90",
+					"paintkit": "default",
+					"type": "Submachine Gun",
+					"ammo_clip": 50,
+					"ammo_clip_max": 50,
+					"ammo_reserve": 2,
+					"state": "active"
+				},
+				"weapon_2": {
+					"name": "weapon_p250",
+					"paintkit": "default",
+					"type": "Pistol",
+					"ammo_clip": 13,
+					"ammo_clip_max": 13,
+					"ammo_reserve": 3,
+					"state": "holstered"
+				}
+			},
+			"match_stats": {
+				"kills": 0,
+				"assists": 0,
+				"deaths": 1,
+				"mvps": 0,
+				"score": 0
+			},
+			"position": "334.37, 2433.73, -120.36",
+			"forward": "-0.668, -0.744, -0.000"
+		},
+		"316": {
+			"name": "Гарві",
+			"observer_slot": 6,
+			"team": "T",
+			"state": {
+				"health": 100,
+				"armor": 100,
+				"helmet": true,
+				"flashed": 0,
+				"smoked": 0,
+				"burning": 0,
+				"money": 200,
+				"round_kills": 0,
+				"round_killhs": 0,
+				"round_totaldmg": 0,
+				"equip_value": 3700
+			},
+			"weapons": {
+				"weapon_0": {
+					"name": "weapon_knife_t",
+					"paintkit": "default",
+					"type": "Knife",
+					"state": "holstered"
+				},
+				"weapon_1": {
+					"name": "weapon_c4",
+					"paintkit": "default",
+					"type": "C4",
+					"state": "holstered"
+				},
+				"weapon_2": {
+					"name": "weapon_xm1014",
+					"paintkit": "default",
+					"type": "Shotgun",
+					"ammo_clip": 7,
+					"ammo_clip_max": 7,
+					"ammo_reserve": 32,
+					"state": "active"
+				},
+				"weapon_3": {
+					"name": "weapon_deagle",
+					"paintkit": "default",
+					"type": "Pistol",
+					"ammo_clip": 7,
+					"ammo_clip_max": 7,
+					"ammo_reserve": 3,
+					"state": "holstered"
+				}
+			},
+			"match_stats": {
+				"kills": 2,
+				"assists": 0,
+				"deaths": 1,
+				"mvps": 0,
+				"score": 4
+			},
+			"position": "-1076.00, -843.00, 116.79",
+			"forward": "-0.664, 0.748, -0.000"
+		},
+		"320": {
+			"name": "Улісс",
+			"observer_slot": 7,
+			"team": "T",
+			"state": {
+				"health": 100,
+				"armor": 100,
+				"helmet": true,
+				"flashed": 0,
+				"smoked": 0,
+				"burning": 0,
+				"money": 500,
+				"round_kills": 0,
+				"round_killhs": 0,
+				"round_totaldmg": 0,
+				"equip_value": 3000
+			},
+			"weapons": {
+				"weapon_0": {
+					"name": "weapon_knife_t",
+					"paintkit": "default",
+					"type": "Knife",
+					"state": "holstered"
+				},
+				"weapon_1": {
+					"name": "weapon_glock",
+					"paintkit": "default",
+					"type": "Pistol",
+					"ammo_clip": 20,
+					"ammo_clip_max": 20,
+					"ammo_reserve": 3,
+					"state": "holstered"
+				},
+				"weapon_2": {
+					"name": "weapon_galilar",
+					"paintkit": "default",
+					"type": "Rifle",
+					"ammo_clip": 35,
+					"ammo_clip_max": 35,
+					"ammo_reserve": 4,
+					"state": "active"
+				}
+			},
+			"match_stats": {
+				"kills": 0,
+				"assists": 0,
+				"deaths": 1,
+				"mvps": 0,
+				"score": 0
+			},
+			"position": "-657.27, -755.88, 119.88",
+			"forward": "-0.902, -0.432, -0.000"
+		},
+		"324": {
+			"name": "Адоніс",
+			"observer_slot": 2,
+			"team": "CT",
+			"state": {
+				"health": 100,
+				"armor": 100,
+				"helmet": true,
+				"flashed": 0,
+				"smoked": 0,
+				"burning": 0,
+				"money": 350,
+				"round_kills": 0,
+				"round_killhs": 0,
+				"round_totaldmg": 0,
+				"equip_value": 4150
+			},
+			"weapons": {
+				"weapon_0": {
+					"name": "weapon_knife",
+					"paintkit": "default",
+					"type": "Knife",
+					"state": "holstered"
+				},
+				"weapon_1": {
+					"name": "weapon_famas",
+					"paintkit": "default",
+					"type": "Rifle",
+					"ammo_clip": 25,
+					"ammo_clip_max": 25,
+					"ammo_reserve": 4,
+					"state": "active"
+				},
+				"weapon_2": {
+					"name": "weapon_deagle",
+					"paintkit": "default",
+					"type": "Pistol",
+					"ammo_clip": 7,
+					"ammo_clip_max": 7,
+					"ammo_reserve": 3,
+					"state": "holstered"
+				},
+				"weapon_3": {
+					"name": "weapon_incgrenade",
+					"paintkit": "default",
+					"type": "Grenade",
+					"ammo_reserve": 1,
+					"state": "holstered"
+				}
+			},
+			"match_stats": {
+				"kills": 0,
+				"assists": 0,
+				"deaths": 1,
+				"mvps": 0,
+				"score": 0
+			},
+			"position": "258.16, 2480.55, -121.08",
+			"forward": "0.352, -0.936, -0.000"
+		},
+		"328": {
+			"name": "Олі",
+			"observer_slot": 8,
+			"team": "T",
+			"state": {
+				"health": 100,
+				"armor": 100,
+				"helmet": true,
+				"flashed": 0,
+				"smoked": 0,
+				"burning": 0,
+				"money": 1250,
+				"round_kills": 0,
+				"round_killhs": 0,
+				"round_totaldmg": 0,
+				"equip_value": 2350
+			},
+			"weapons": {
+				"weapon_0": {
+					"name": "weapon_knife_t",
+					"paintkit": "default",
+					"type": "Knife",
+					"state": "holstered"
+				},
+				"weapon_1": {
+					"name": "weapon_nova",
+					"paintkit": "default",
+					"type": "Shotgun",
+					"ammo_clip": 8,
+					"ammo_clip_max": 8,
+					"ammo_reserve": 32,
+					"state": "active"
+				},
+				"weapon_2": {
+					"name": "weapon_p250",
+					"paintkit": "default",
+					"type": "Pistol",
+					"ammo_clip": 13,
+					"ammo_clip_max": 13,
+					"ammo_reserve": 3,
+					"state": "holstered"
+				}
+			},
+			"match_stats": {
+				"kills": 1,
+				"assists": 0,
+				"deaths": 1,
+				"mvps": 0,
+				"score": 2
+			},
+			"position": "-1015.00, -808.00, 116.08",
+			"forward": "-1.000, -0.019, -0.000"
+		},
+		"332": {
+			"name": "Кларенс",
+			"observer_slot": 3,
+			"team": "CT",
+			"state": {
+				"health": 100,
+				"armor": 100,
+				"helmet": true,
+				"flashed": 0,
+				"smoked": 0,
+				"burning": 0,
+				"money": 2150,
+				"round_kills": 0,
+				"round_killhs": 0,
+				"round_totaldmg": 0,
+				"equip_value": 2350
+			},
+			"weapons": {
+				"weapon_0": {
+					"name": "weapon_knife",
+					"paintkit": "default",
+					"type": "Knife",
+					"state": "holstered"
+				},
+				"weapon_1": {
+					"name": "weapon_nova",
+					"paintkit": "default",
+					"type": "Shotgun",
+					"ammo_clip": 8,
+					"ammo_clip_max": 8,
+					"ammo_reserve": 32,
+					"state": "active"
+				},
+				"weapon_2": {
+					"name": "weapon_p250",
+					"paintkit": "default",
+					"type": "Pistol",
+					"ammo_clip": 13,
+					"ammo_clip_max": 13,
+					"ammo_reserve": 3,
+					"state": "holstered"
+				}
+			},
+			"match_stats": {
+				"kills": 0,
+				"assists": 1,
+				"deaths": 1,
+				"mvps": 0,
+				"score": 1
+			},
+			"position": "351.39, 2352.94, -120.47",
+			"forward": "-0.936, -0.352, -0.000"
+		},
+		"336": {
+			"name": "Ґреймут",
+			"observer_slot": 9,
+			"team": "T",
+			"state": {
+				"health": 100,
+				"armor": 100,
+				"helmet": true,
+				"flashed": 0,
+				"smoked": 0,
+				"burning": 0,
+				"money": 1100,
+				"round_kills": 0,
+				"round_killhs": 0,
+				"round_totaldmg": 0,
+				"equip_value": 3100
+			},
+			"weapons": {
+				"weapon_0": {
+					"name": "weapon_knife_t",
+					"paintkit": "default",
+					"type": "Knife",
+					"state": "holstered"
+				},
+				"weapon_1": {
+					"name": "weapon_galilar",
+					"paintkit": "default",
+					"type": "Rifle",
+					"ammo_clip": 35,
+					"ammo_clip_max": 35,
+					"ammo_reserve": 4,
+					"state": "active"
+				},
+				"weapon_2": {
+					"name": "weapon_p250",
+					"paintkit": "default",
+					"type": "Pistol",
+					"ammo_clip": 13,
+					"ammo_clip_max": 13,
+					"ammo_reserve": 3,
+					"state": "holstered"
+				}
+			},
+			"match_stats": {
+				"kills": 2,
+				"assists": 0,
+				"deaths": 1,
+				"mvps": 0,
+				"score": 6
+			},
+			"position": "-1181.00, -754.00, 120.18",
+			"forward": "0.765, 0.644, -0.000"
+		},
+		"340": {
+			"name": "Ferris",
+			"observer_slot": 4,
+			"team": "CT",
+			"state": {
+				"health": 100,
+				"armor": 100,
+				"helmet": true,
+				"flashed": 0,
+				"smoked": 0,
+				"burning": 0,
+				"money": 200,
+				"round_kills": 0,
+				"round_killhs": 0,
+				"round_totaldmg": 0,
+				"equip_value": 4500
+			},
+			"weapons": {
+				"weapon_0": {
+					"name": "weapon_knife",
+					"paintkit": "default",
+					"type": "Knife",
+					"state": "holstered"
+				},
+				"weapon_1": {
+					"name": "weapon_hkp2000",
+					"paintkit": "default",
+					"type": "Pistol",
+					"ammo_clip": 13,
+					"ammo_clip_max": 13,
+					"ammo_reserve": 4,
+					"state": "holstered"
+				},
+				"weapon_2": {
+					"name": "weapon_aug",
+					"paintkit": "default",
+					"type": "Rifle",
+					"ammo_clip": 30,
+					"ammo_clip_max": 30,
+					"ammo_reserve": 3,
+					"state": "active"
+				}
+			},
+			"match_stats": {
+				"kills": 0,
+				"assists": 0,
+				"deaths": 1,
+				"mvps": 0,
+				"score": 0
+			},
+			"position": "160.12, 2369.68, -119.92",
+			"forward": "0.927, 0.376, -0.000"
+		},
+		"424": {
+			"name": "Дашен",
+			"observer_slot": 5,
+			"team": "CT",
+			"state": {
+				"health": 100,
+				"armor": 100,
+				"helmet": true,
+				"flashed": 0,
+				"smoked": 0,
+				"burning": 0,
+				"money": 3650,
+				"round_kills": 0,
+				"round_killhs": 0,
+				"round_totaldmg": 0,
+				"equip_value": 2250
+			},
+			"weapons": {
+				"weapon_0": {
+					"name": "weapon_knife",
+					"paintkit": "default",
+					"type": "Knife",
+					"state": "holstered"
+				},
+				"weapon_1": {
+					"name": "weapon_hkp2000",
+					"paintkit": "default",
+					"type": "Pistol",
+					"ammo_clip": 13,
+					"ammo_clip_max": 13,
+					"ammo_reserve": 4,
+					"state": "holstered"
+				},
+				"weapon_2": {
+					"name": "weapon_nova",
+					"paintkit": "default",
+					"type": "Shotgun",
+					"ammo_clip": 8,
+					"ammo_clip_max": 8,
+					"ammo_reserve": 32,
+					"state": "active"
+				}
+			},
+			"match_stats": {
+				"kills": 3,
+				"assists": 0,
+				"deaths": 0,
+				"mvps": 1,
+				"score": 8
+			},
+			"position": "264.45, 2210.39, -125.19",
+			"forward": "-0.936, -0.352, -0.000"
+		}
+	},
+	"grenades": {
+
+	},
+	"bomb": {
+		"state": "carried",
+		"position": "-1076.00, -843.00, 156.79",
+		"player": "316"
+	},
+	"previously": {
+		"round": {
+			"phase": "over",
+			"win_team": "CT",
+			"bomb": "defused"
+		},
+		"phase_countdowns": {
+			"phase": "over",
+			"phase_ends_in": "4.6"
+		},
+		"player": {
+			"activity": "playing",
+			"state": {
+				"health": 63,
+				"armor": 0,
+				"helmet": false,
+				"money": 5500,
+				"round_kills": 3,
+				"round_killhs": 1,
+				"round_totaldmg": 216,
+				"equip_value": 200
+			},
+			"weapons": {
+				"weapon_1": {
+					"ammo_clip": 6,
+					"ammo_reserve": 2,
+					"state": "active"
+				}
+			}
+		},
+		"allplayers": {
+			"307": {
+				"name": "Колін",
+				"observer_slot": 0,
+				"team": "CT",
+				"state": {
+					"health": 0,
+					"armor": 0,
+					"helmet": false,
+					"flashed": 0,
+					"smoked": 0,
+					"burning": 0,
+					"money": 4600,
+					"round_kills": 1,
+					"round_killhs": 0,
+					"round_totaldmg": 81,
+					"equip_value": 0
+				},
+				"weapons": {
+
+				},
+				"match_stats": {
+					"kills": 1,
+					"assists": 1,
+					"deaths": 1,
+					"mvps": 0,
+					"score": 3
+				},
+				"position": "530.76, -945.63, 223.13",
+				"forward": "1.000, 0.000, -0.000"
+			},
+			"311": {
+				"name": "Волт",
+				"observer_slot": 1,
+				"team": "CT",
+				"state": {
+					"health": 0,
+					"armor": 0,
+					"helmet": false,
+					"flashed": 0,
+					"smoked": 0,
+					"burning": 0,
+					"money": 4300,
+					"round_kills": 0,
+					"round_killhs": 0,
+					"round_totaldmg": 21,
+					"equip_value": 0
+				},
+				"weapons": {
+
+				},
+				"match_stats": {
+					"kills": 0,
+					"assists": 0,
+					"deaths": 1,
+					"mvps": 0,
+					"score": 0
+				},
+				"position": "530.90, -945.80, 222.20",
+				"forward": "1.000, 0.000, -0.000"
+			},
+			"315": {
+				"name": "Гарві",
+				"observer_slot": 6,
+				"team": "T",
+				"state": {
+					"health": 0,
+					"armor": 0,
+					"helmet": false,
+					"flashed": 0,
+					"smoked": 0,
+					"burning": 0,
+					"money": 3900,
+					"round_kills": 2,
+					"round_killhs": 0,
+					"round_totaldmg": 200,
+					"equip_value": 0
+				},
+				"weapons": {
+
+				},
+				"match_stats": {
+					"kills": 2,
+					"assists": 0,
+					"deaths": 1,
+					"mvps": 0,
+					"score": 4
+				},
+				"position": "530.95, -945.86, 221.90",
+				"forward": "1.000, 0.000, -0.000"
+			},
+			"319": {
+				"name": "Улісс",
+				"observer_slot": 7,
+				"team": "T",
+				"state": {
+					"health": 0,
+					"armor": 0,
+					"helmet": false,
+					"flashed": 0,
+					"smoked": 0,
+					"burning": 0,
+					"money": 3300,
+					"round_kills": 0,
+					"round_killhs": 0,
+					"round_totaldmg": 24,
+					"equip_value": 0
+				},
+				"weapons": {
+
+				},
+				"match_stats": {
+					"kills": 0,
+					"assists": 0,
+					"deaths": 1,
+					"mvps": 0,
+					"score": 0
+				},
+				"position": "530.94, -945.84, 221.99",
+				"forward": "1.000, 0.000, -0.000"
+			},
+			"323": {
+				"name": "Адоніс",
+				"observer_slot": 2,
+				"team": "CT",
+				"state": {
+					"health": 0,
+					"armor": 0,
+					"helmet": false,
+					"flashed": 0,
+					"smoked": 0,
+					"burning": 0,
+					"money": 4300,
+					"round_kills": 0,
+					"round_killhs": 0,
+					"round_totaldmg": 44,
+					"equip_value": 0
+				},
+				"weapons": {
+
+				},
+				"match_stats": {
+					"kills": 0,
+					"assists": 0,
+					"deaths": 1,
+					"mvps": 0,
+					"score": 0
+				},
+				"position": "530.90, -945.80, 222.22",
+				"forward": "1.000, 0.000, -0.000"
+			},
+			"327": {
+				"name": "Олі",
+				"observer_slot": 8,
+				"team": "T",
+				"state": {
+					"health": 0,
+					"armor": 0,
+					"helmet": false,
+					"flashed": 0,
+					"smoked": 0,
+					"burning": 0,
+					"money": 3600,
+					"round_kills": 1,
+					"round_killhs": 0,
+					"round_totaldmg": 82,
+					"equip_value": 0
+				},
+				"weapons": {
+
+				},
+				"match_stats": {
+					"kills": 1,
+					"assists": 0,
+					"deaths": 1,
+					"mvps": 0,
+					"score": 2
+				},
+				"position": "530.90, -945.80, 222.20",
+				"forward": "1.000, 0.000, -0.000"
+			},
+			"331": {
+				"name": "Кларенс",
+				"observer_slot": 3,
+				"team": "CT",
+				"state": {
+					"health": 0,
+					"armor": 0,
+					"helmet": false,
+					"flashed": 0,
+					"smoked": 0,
+					"burning": 0,
+					"money": 4300,
+					"round_kills": 0,
+					"round_killhs": 0,
+					"round_totaldmg": 38,
+					"equip_value": 0
+				},
+				"weapons": {
+
+				},
+				"match_stats": {
+					"kills": 0,
+					"assists": 1,
+					"deaths": 1,
+					"mvps": 0,
+					"score": 1
+				},
+				"position": "530.90, -945.80, 222.20",
+				"forward": "1.000, 0.000, -0.000"
+			},
+			"335": {
+				"name": "Ґреймут",
+				"observer_slot": 9,
+				"team": "T",
+				"state": {
+					"health": 0,
+					"armor": 0,
+					"helmet": false,
+					"flashed": 0,
+					"smoked": 0,
+					"burning": 0,
+					"money": 4200,
+					"round_kills": 2,
+					"round_killhs": 1,
+					"round_totaldmg": 231,
+					"equip_value": 0
+				},
+				"weapons": {
+
+				},
+				"match_stats": {
+					"kills": 2,
+					"assists": 0,
+					"deaths": 1,
+					"mvps": 0,
+					"score": 6
+				},
+				"position": "521.00, -934.00, 284.00",
+				"forward": "1.000, 0.000, -0.000"
+			},
+			"339": {
+				"name": "Ferris",
+				"observer_slot": 4,
+				"team": "CT",
+				"state": {
+					"health": 0,
+					"armor": 0,
+					"helmet": false,
+					"flashed": 0,
+					"smoked": 0,
+					"burning": 0,
+					"money": 4300,
+					"round_kills": 0,
+					"round_killhs": 0,
+					"round_totaldmg": 0,
+					"equip_value": 0
+				},
+				"weapons": {
+
+				},
+				"match_stats": {
+					"kills": 0,
+					"assists": 0,
+					"deaths": 1,
+					"mvps": 0,
+					"score": 0
+				},
+				"position": "530.88, -945.78, 222.33",
+				"forward": "1.000, 0.000, -0.000"
+			},
+			"424": {
+				"state": {
+					"health": 63,
+					"armor": 0,
+					"helmet": false,
+					"money": 5500,
+					"round_kills": 3,
+					"round_killhs": 1,
+					"round_totaldmg": 216,
+					"equip_value": 200
+				},
+				"weapons": {
+					"weapon_1": {
+						"ammo_clip": 6,
+						"ammo_reserve": 2,
+						"state": "active"
+					}
+				},
+				"position": "788.43, 2520.77, 94.54",
+				"forward": "-0.464, -0.885, -0.033"
+			}
+		},
+		"bomb": {
+			"state": "defused",
+			"position": "1046.59, 2606.84, 96.44"
+		}
+	},
+	"added": {
+		"player": {
+			"weapons": {
+				"weapon_2": true
+			}
+		},
+		"allplayers": {
+			"424": {
+				"weapons": {
+					"weapon_2": true
+				}
+			},
+			"308": true,
+			"312": true,
+			"316": true,
+			"320": true,
+			"324": true,
+			"328": true,
+			"332": true,
+			"336": true,
+			"340": true
+		},
+		"bomb": {
+			"player": true
+		}
+	},
+	"auth": {
+		"token": "PredictionModelSecretToken2026"
+	}
+}

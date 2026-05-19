@@ -1,0 +1,65 @@
+# =============================================================================
+#  CS2 Predictor — training configuration
+# =============================================================================
+#  The full YAML schema is loaded and validated at startup. Unknown keys cause
+#  a hard failure so typos surface immediately. Edit this file rather than
+#  passing CLI flags for most parameters.
+# =============================================================================
+
+spark:
+  appName: "cs2-predictor-trainer"
+
+  # In local mode, "local[N]" runs N task threads inside the embedded JVM.
+  # Tune for your CPU: leave 1–2 threads free for the OS / driver overhead.
+  # 14 of 16 threads is a good fit for an 8c/16t Ryzen 7 5700X.
+  master: "local[14]"
+
+  # ~2× physical core count is a reasonable starting point for this dataset size.
+  shufflePartitions: 32
+
+  # NOTE: in local mode this value is INFORMATIONAL ONLY — the JVM heap is
+  # fixed at process start, so it must be set via -Xmx on the launching JVM.
+  # See `pom.xml` (exec-maven-plugin <argument>-Xmx8g</argument>) and the
+  # README's `java -jar` command. Once you switch to spark-submit / cluster
+  # mode, this value becomes functional.
+  driverMemory: "8g"
+
+input:
+  # Single Parquet file OR a directory containing Parquet files.
+  parquetPath: "./data/cs2/cs2_snapshots.parquet"
+
+split:
+  # Match-grouped split: every snapshot of a given match_id ends up entirely
+  # in train, val, or test — never spread across them. Prevents data leakage.
+  trainFraction: 0.8
+  validationFraction: 0.1
+  testFraction: 0.1
+  seed: 42
+  cvFolds: 3   # k-fold cross-validation inside the training set (original 5)
+
+model:
+  type: "logistic_regression"   # currently the only supported type
+  maxIter: 100
+  hyperparameters:
+    # L2 regularization strength values to grid-search.
+    # elasticNetParam is pinned to 0.0 (pure L2) in the trainer for simplicity.
+    regParam: [0.0, 0.001, 0.01, 0.1, 1.0]
+
+evaluation:
+  # Number of bins for the reliability diagram / ECE calculation.
+  calibrationBins: 10
+
+  # Dimensions to compute sliced metrics over (in addition to global metrics).
+  # Empty list = global metrics only.
+  sliceBy:
+    - "bomb_planted"
+    - "alive_diff_bucket"
+    - "remaining_time_tertile"
+
+  # If true, writes a small Parquet with test-set predictions next to the model
+  # for offline analysis (reliability plots, error inspection).
+  writeReferencePredictions: true
+
+output:
+  modelDir: "./models/cs2-predictor"
+  overwriteExisting: true
